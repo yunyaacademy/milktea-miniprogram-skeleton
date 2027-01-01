@@ -54,7 +54,7 @@
 ## 附录
 
 ### 域名
-+ 域名：（待填写）
++ 域名：milktea.guoxiaoqu.xyz
 + https 证书与自动续期：Let's Encrypt + certbot
 
 ### 服务器项目目录

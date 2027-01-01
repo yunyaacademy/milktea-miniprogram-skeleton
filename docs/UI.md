@@ -1,7 +1,7 @@
 # UI 设计
 
 + 设计工具：Figma / Figma MCP
-+ 设计稿：（待填写）
++ 设计稿：https://www.figma.com/design/Vaaj2DmNOUuFNafehir5C1/%E5%A5%B6%E8%8C%B6%E7%82%B9%E5%8D%95%E5%B0%8F%E7%A8%8B%E5%BA%8F?node-id=1-3&t=Z2MT7bVdT9ttgcUt-1
 + 视觉参考：喜茶的点单流程；不复制喜茶品牌或素材
 
 ## 页面
